@@ -195,7 +195,7 @@
       "en": "An unofficial gacha site where Twitch clips become cards you draw and collect. Rarity is decided by a clip's view count."
     },
     "tags": ["TypeScript", "Vite", "Cloudflare Pages"],
-    "links": { "github": null, "site": null }
+    "links": { "github": null, "site": "https://twitch-gacha-bsl.pages.dev" }
   },
   {
     "id": "aifilm",

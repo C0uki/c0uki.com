@@ -8,7 +8,7 @@
       "en": "A desktop shell for Windows where the wallpaper picks the colours. It has a bar, dock, sidebars and desktop widgets styled after macOS."
     },
     "tags": ["Rust", "TypeScript", "Windows"],
-    "links": { "github": "https://github.com/C0uki/beautiful-wallpaper", "site": "https://beautiful-wallpaper-web.vercel.app" }
+    "links": { "github": "https://github.com/C0uki/beautiful-wallpaper", "site": "https://beautiful-wallpaper-web.c0uki.com" }
   },
   {
     "id": "ai-loop-synth-studio",
@@ -85,7 +85,7 @@
       "en": "A poker site with 24 game variants. Play the bots right in the browser, or open a room and play online with friends."
     },
     "tags": ["TypeScript"],
-    "links": { "github": null, "site": "https://poker-online-web.vercel.app" }
+    "links": { "github": null, "site": "https://poker-online-web.c0uki.com" }
   },
   {
     "id": "zibunconnect-web",

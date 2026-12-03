@@ -1,0 +1,5 @@
+---
+// 日本語と英語の両方を HTML に入れる。表示の切り替えは CSS（html[data-lang]）だけで行う。
+const { ja, en } = Astro.props as { ja: string; en: string };
+---
+<span lang="ja">{ja}</span><span lang="en">{en}</span>

@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import type { Project } from '../data/types';
+import projects from '../data/projects.json';
+
+// 並び順: ラベルごと（公開中 → 開発中 → 構想中）、同じラベルの中は projects.json に書いた順。
+// hold: true の作品は公開前の確認待ちなので表示しない。
+const order = ['released', 'developing', 'planned'];
+const shown = (projects as Project[])
+  .filter((p) => !p.hold)
+  .sort((a, b) => order.indexOf(a.label) - order.indexOf(b.label)); // sort は安定ソート
+---
+<Base>
+  <section aria-labelledby="about">
+    <h1 id="about">Couki</h1>
+    <p class="lead">
+      <T
+        ja="Windows で毎日使うものを、自分の手で作り直すのが好きです。IME やデスクトップシェルのような低いレイヤーから、ブラウザで遊べるゲームや Web アプリまで作っています。よく使う言語は Rust / TypeScript / C++ です。"
+        en="I like rebuilding the tools I use every day on Windows with my own hands — from low-level pieces such as an IME and a desktop shell to browser games and web apps. My main languages are Rust, TypeScript and C++."
+      />
+    </p>
+  </section>
+
+  <section aria-labelledby="works">
+    <h2 id="works"><T ja="作品" en="Works" /></h2>
+    <ul class="cards">
+      {shown.map((p) => <ProjectCard project={p} />)}
+    </ul>
+  </section>
+
+  <section aria-labelledby="links">
+    <h2 id="links"><T ja="リンク" en="Links" /></h2>
+    <ul class="links">
+      <li><a href="https://github.com/C0uki" rel="noopener">GitHub (C0uki)</a></li>
+      <li><T ja="連絡先" en="Contact" />: <a href="mailto:contact@c0uki.com">contact@c0uki.com</a></li>
+    </ul>
+  </section>
+</Base>

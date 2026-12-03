@@ -1,0 +1,233 @@
+[
+  {
+    "id": "beautiful-wallpaper",
+    "name": "beautiful-wallpaper",
+    "label": "released",
+    "description": {
+      "ja": "壁紙が配色を決める、Windows 用デスクトップシェル。macOS に寄せたデザインのバー・ドック・サイドバー・デスクトップウィジェットを備えます。",
+      "en": "A desktop shell for Windows where the wallpaper picks the colours. It has a bar, dock, sidebars and desktop widgets styled after macOS."
+    },
+    "tags": ["Rust", "TypeScript", "Windows"],
+    "links": { "github": "https://github.com/C0uki/beautiful-wallpaper", "site": "https://beautiful-wallpaper-web.vercel.app" }
+  },
+  {
+    "id": "ai-loop-synth-studio",
+    "name": "Loop Studio",
+    "label": "released",
+    "description": {
+      "ja": "11音色のシンセと、短いフレーズから約1分のループ曲を自動で作るブラウザアプリ。音はすべて Web Audio API で合成し、作曲はルールベース（LLM は使いません）。",
+      "en": "A browser app with an 11-voice synth that turns a short phrase into a loop of about a minute. All sound is synthesized with the Web Audio API, and composition is rule-based (no LLM)."
+    },
+    "tags": ["TypeScript", "Web Audio API", "Vite"],
+    "links": { "github": "https://github.com/C0uki/ai-loop-synth-studio", "site": "https://ai-loop-synth-studio.c0uki.com" }
+  },
+  {
+    "id": "assassin-web",
+    "name": "影の刃 — Shadow Blade",
+    "label": "released",
+    "description": {
+      "ja": "アサシンクリード風の2D横スクロール・ステルスアクション。TypeScript と素の Canvas2D だけで作り、ゲームエンジンや画像ファイルは使っていません。",
+      "en": "A 2D side-scrolling stealth action game in the spirit of Assassin's Creed, built with only TypeScript and plain Canvas2D — no game engine and no image files."
+    },
+    "tags": ["TypeScript", "Canvas2D", "Vite"],
+    "links": { "github": "https://github.com/C0uki/Assassin-web", "site": "https://assassin-web.c0uki.com" }
+  },
+  {
+    "id": "dentya",
+    "name": "デン鉄 -DENTYA- 日本一周すごろく",
+    "label": "released",
+    "description": {
+      "ja": "ブラウザで遊べる、桃鉄風の日本一周すごろくゲーム。全国99都市の駅で物件を買い、決算や貧乏神のドタバタを乗り越えて総資産を競います。",
+      "en": "A Momotetsu-style board game you play in the browser. Buy properties across 99 Japanese cities and compete on total assets while surviving yearly settlements and the Poverty God."
+    },
+    "tags": ["TypeScript", "Vite"],
+    "links": { "github": "https://github.com/C0uki/dentya", "site": "https://dentya.c0uki.com" }
+  },
+  {
+    "id": "web-moba",
+    "name": "ミニMOBA",
+    "label": "released",
+    "description": {
+      "ja": "ブラウザだけで遊べる 5 vs 5 のミニ MOBA。ビルド不要・依存ライブラリなしで、素の HTML / CSS / JavaScript と Canvas で作っています。",
+      "en": "A 5-vs-5 mini MOBA you play right in the browser. No build step and no dependencies — just plain HTML, CSS, JavaScript and Canvas."
+    },
+    "tags": ["JavaScript", "Canvas", "HTML/CSS"],
+    "links": { "github": "https://github.com/C0uki/web-moba", "site": "https://web-moba.c0uki.com" }
+  },
+  {
+    "id": "slot-web",
+    "name": "slot-web",
+    "label": "released",
+    "description": {
+      "ja": "CloverPit 風のローグライク・スロットゲーム。ノルマと回数制限の中でお守りを買って強化していくモードと、自由に回せるフリーモードがあります。",
+      "en": "A CloverPit-style roguelike slot game. Beat each round's quota within a spin limit and buy charms to power up, or switch to a free mode with no quota."
+    },
+    "tags": ["TypeScript", "Vite"],
+    "links": { "github": "https://github.com/C0uki/slot-web", "site": "https://slot-web.c0uki.com" }
+  },
+  {
+    "id": "trade-stocks-web",
+    "name": "ヒストリカル・トレード",
+    "label": "released",
+    "description": {
+      "ja": "いつの相場かわからない1年で、株・暗号資産・先物を売買して腕を競う投資ゲーム。一般公開しているのは架空銘柄だけです。",
+      "en": "An investing game where you trade stocks, crypto and futures through a year of unknown market history and compete on skill. Only fictional securities are public."
+    },
+    "tags": ["Next.js", "TypeScript", "Postgres", "Drizzle"],
+    "links": { "github": "https://github.com/C0uki/trade-stocks-web", "site": "https://trade-stocks-web-couki.vercel.app" }
+  },
+  {
+    "id": "poker-online-web",
+    "name": "ポーカーハウス / Poker House",
+    "label": "released",
+    "description": {
+      "ja": "24種類のルールを遊べるポーカーサイト。CPU 対戦はブラウザ内で完結し、ルームを作れば友達とオンライン対戦もできます。",
+      "en": "A poker site with 24 game variants. Play the bots right in the browser, or open a room and play online with friends."
+    },
+    "tags": ["TypeScript"],
+    "links": { "github": null, "site": "https://poker-online-web.vercel.app" }
+  },
+  {
+    "id": "zibunconnect-web",
+    "name": "じぶんコネクト",
+    "label": "released",
+    "description": {
+      "ja": "アイデアがぱっと出ない人向けのアシスタント。AI が出す質問に答えていくと、選んだ要素を組み合わせたコンセプト案が6つ届きます。",
+      "en": "An assistant for people who struggle to come up with ideas. Answer a series of AI-generated questions and get six concept ideas combining your choices."
+    },
+    "tags": ["Next.js", "TypeScript", "Gemini API"],
+    "links": { "github": null, "site": "https://zibunconnect-web.vercel.app" }
+  },
+  {
+    "id": "zibunconnect-presentation",
+    "name": "じぶんコネクト 発表スライド",
+    "label": "released",
+    "description": {
+      "ja": "「じぶんコネクト」を紹介する、Web ページ形式の発表スライド。キーボードやクリックで進みます。",
+      "en": "Presentation slides for \"Jibun Connect\", built as a web page and navigated with the keyboard or clicks."
+    },
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "links": { "github": null, "site": "https://zibunconnect-presentation.c0uki.com" }
+  },
+  {
+    "id": "cool-ui",
+    "name": "Cool UI ガイド",
+    "label": "released",
+    "description": {
+      "ja": "ゲームのような UI のデザイン言語集。ダッシュボード風・ペルソナ風・妖怪ウォッチ風の3つのガイドを収めています。",
+      "en": "A collection of game-like UI design languages, with three guides: dashboard style, Persona style and Yo-kai Watch style."
+    },
+    "tags": ["HTML", "CSS"],
+    "links": { "github": null, "site": "https://cool-ui.c0uki.com" }
+  },
+  {
+    "id": "pc-login-control",
+    "name": "PC Login Control",
+    "label": "released",
+    "description": {
+      "ja": "PC の起動時に個人認証を求め、利用ログを記録するログイン管理システム。組織ごとにデータを分けるマルチテナント構成で、API は Cloudflare Workers と D1 で動いています。",
+      "en": "A login-management system that requires authentication when a PC starts and records usage logs. It is multi-tenant, keeping each organization's data separate, and its API runs on Cloudflare Workers and D1."
+    },
+    "tags": ["TypeScript", "React Native", "Cloudflare Workers", "D1"],
+    "links": { "github": "https://github.com/C0uki/pc-login-control", "site": "https://pc-login-control.c0uki.com" }
+  },
+  {
+    "id": "p2p-tethering-camera",
+    "name": "P2P テザリングカメラ",
+    "label": "released",
+    "description": {
+      "ja": "スマホのカメラ映像を、同じ Wi-Fi（テザリング）内のパソコンへ送るブラウザアプリ。WebRTC（PeerJS）を使い、インストールは不要です。",
+      "en": "A browser app that streams a phone's camera to a PC on the same Wi-Fi (tethering) network. It uses WebRTC via PeerJS and needs no installation."
+    },
+    "tags": ["JavaScript", "WebRTC", "PeerJS"],
+    "links": { "github": "https://github.com/C0uki/p2p-tethering-camera", "site": null }
+  },
+  {
+    "id": "rovyl",
+    "name": "rovyl（日本語化フォーク）",
+    "label": "released",
+    "description": {
+      "ja": "中ボタン長押しで開く、Windows 用のラジアルランチャー。公開されているプロジェクトを fork し、日本語化して v1.13.0 を公開しました。",
+      "en": "A radial launcher for Windows that opens when you hold the middle mouse button. I forked the public project, added Japanese localization, and published v1.13.0."
+    },
+    "tags": ["TypeScript", "Windows", "i18n"],
+    "links": { "github": "https://github.com/C0uki/rovyl", "site": null }
+  },
+  {
+    "id": "ohagey",
+    "name": "おはぎー (Ohagey)",
+    "label": "developing",
+    "description": {
+      "ja": "azooKey のニューラルかな漢字変換（Zenzai）を使った、Windows 向けの日本語 IME。TSF の層と候補ウィンドウをゼロから作り直しています。いまは雛形の段階です。",
+      "en": "A Japanese IME for Windows built on azooKey's neural kana-kanji conversion (Zenzai), with the TSF layer and candidate window rebuilt from scratch. Still at the scaffolding stage."
+    },
+    "tags": ["C++", "Swift", "TSF", "WinUI 3"],
+    "links": { "github": "https://github.com/C0uki/Ohagey", "site": null }
+  },
+  {
+    "id": "youtube-ambilight",
+    "name": "モアーカラー for YouTube",
+    "label": "developing",
+    "description": {
+      "ja": "YouTube の動画の周りにアンビエントライトを表示するブラウザ拡張機能。Ambient light for YouTube™ の非公式の改変版で、日本語化とストア公開の準備を進めています。",
+      "en": "A browser extension that adds ambient light around YouTube videos. An unofficial modified version of Ambient light for YouTube™, with Japanese localization and a store listing in preparation."
+    },
+    "tags": ["JavaScript", "Browser extension"],
+    "links": { "github": "https://github.com/C0uki/youtube-ambilight", "site": null }
+  },
+  {
+    "id": "spam-hunter",
+    "name": "spam-hunter",
+    "label": "developing",
+    "description": {
+      "ja": "Twitch のライブ配信チャットを記録し、荒らし判定モデル Laya が日本語の配信チャットでどのくらい当たるかを評価するツールです。",
+      "en": "A tool that records Twitch live-stream chat and evaluates how well the Laya spam-detection model performs on Japanese chat."
+    },
+    "tags": ["Python", "Twitch API"],
+    "links": { "github": "https://github.com/C0uki/spam-hunter", "site": null }
+  },
+  {
+    "id": "twitch-gacha",
+    "name": "Twitch Gacha",
+    "label": "developing",
+    "description": {
+      "ja": "Twitch のクリップをカードにして引いて集める、非公式のガチャサイト。クリップの再生数でレア度が決まります。",
+      "en": "An unofficial gacha site where Twitch clips become cards you draw and collect. Rarity is decided by a clip's view count."
+    },
+    "tags": ["TypeScript", "Vite", "Cloudflare Pages"],
+    "links": { "github": null, "site": null }
+  },
+  {
+    "id": "aifilm",
+    "name": "aifilm",
+    "label": "developing",
+    "description": {
+      "ja": "文章を入れると3DCG の動画ができる道具。AI が部品の組み合わせ（設計図）を書き、それを描画するので、GPU の弱い PC でも動きます。",
+      "en": "A tool that turns text into a 3DCG video. An AI writes a blueprint of parts and the tool renders it, so it runs even on PCs with weak GPUs."
+    },
+    "tags": ["Python", "3DCG"],
+    "links": { "github": null, "site": null }
+  },
+  {
+    "id": "wifi",
+    "name": "Wi-Fiリンク",
+    "label": "planned",
+    "description": {
+      "ja": "URL をタップするだけで Android に Wi-Fi を追加できる仕組み。Android アプリ（Kotlin）と、リンクを作る静的サイトで構成する計画です。",
+      "en": "A way to add Wi-Fi to an Android phone just by tapping a link. Planned as an Android app (Kotlin) plus a static site that generates the links."
+    },
+    "tags": ["Kotlin", "Android"],
+    "links": { "github": null, "site": null }
+  },
+  {
+    "id": "bluetooth-positioning-system",
+    "name": "BPS — Bluetooth 混雑検知システム",
+    "label": "released",
+    "description": {
+      "ja": "Bluetooth の信号から、会場の各ブースにいる端末の数を数える混雑検知システム。MAC アドレスは保存せず、ハッシュ化した擬似 ID だけを扱います。",
+      "en": "A crowd-detection system that counts devices at each booth of a venue from Bluetooth signals. It never stores MAC addresses, only hashed pseudonymous IDs."
+    },
+    "tags": ["Python", "Bluetooth LE"],
+    "links": { "github": "https://github.com/C0uki/bluetooth-positioning-system", "site": null }
+  }
+]

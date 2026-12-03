@@ -1,0 +1,26 @@
+---
+import T from './T.astro';
+import type { Label, Project } from '../data/types';
+
+const labels: Record<Label, { ja: string; en: string }> = {
+  released: { ja: '公開中', en: 'Released' },
+  developing: { ja: '開発中', en: 'In development' },
+  planned: { ja: '構想中', en: 'Planned' },
+};
+
+const { project: p } = Astro.props as { project: Project };
+---
+<li class="card">
+  <div class="card-head">
+    <h3>{p.name}</h3>
+    <span class={`label label-${p.label}`}><T {...labels[p.label]} /></span>
+  </div>
+  <p><T {...p.description} /></p>
+  {p.tags.length > 0 && <ul class="tags">{p.tags.map((t) => <li>{t}</li>)}</ul>}
+  {(p.links.github || p.links.site) && (
+    <div class="card-links">
+      {p.links.site && <a href={p.links.site} rel="noopener"><T ja="公開ページ" en="Live site" /></a>}
+      {p.links.github && <a href={p.links.github} rel="noopener">GitHub</a>}
+    </div>
+  )}
+</li>

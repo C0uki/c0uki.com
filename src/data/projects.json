@@ -228,6 +228,6 @@
       "en": "A crowd-detection system that counts devices at each booth of a venue from Bluetooth signals. It never stores MAC addresses, only hashed pseudonymous IDs."
     },
     "tags": ["Python", "Bluetooth LE"],
-    "links": { "github": "https://github.com/C0uki/bluetooth-positioning-system", "site": null }
+    "links": { "github": null, "site": null }
   }
 ]

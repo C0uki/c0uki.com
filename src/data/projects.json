@@ -73,7 +73,7 @@
       "ja": "いつの相場かわからない1年で、株・暗号資産・先物を売買して腕を競う投資ゲーム。一般公開しているのは架空銘柄だけです。",
       "en": "An investing game where you trade stocks, crypto and futures through a year of unknown market history and compete on skill. Only fictional securities are public."
     },
-    "tags": ["Next.js", "TypeScript", "Postgres", "Drizzle"],
+    "tags": ["Next.js", "TypeScript", "D1", "Drizzle"],
     "links": { "github": "https://github.com/C0uki/trade-stocks-web", "site": "https://trade-stocks-web.c0uki.com" }
   },
   {

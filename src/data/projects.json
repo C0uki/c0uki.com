@@ -96,7 +96,7 @@
       "en": "An assistant for people who struggle to come up with ideas. Answer a series of AI-generated questions and get six concept ideas combining your choices."
     },
     "tags": ["Next.js", "TypeScript", "Gemini API"],
-    "links": { "github": null, "site": "https://zibunconnect-web.vercel.app" }
+    "links": { "github": null, "site": "https://zibunconnect-web.c0uki.com" }
   },
   {
     "id": "zibunconnect-presentation",

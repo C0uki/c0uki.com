@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="200" viewBox="0 0 320 200">
+  <title>cool-ui</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="-10" y="-10" width="340" height="220" fill="#c81e2b"/>
+    <polygon points="96,-10 190,-10 120,210 26,210" fill="#17090c"/>
+    <polygon points="186,-10 214,-10 144,210 116,210" fill="#ffffff"/>
+    <polygon points="100,44 250,44 236,90 86,90" fill="#ffd400"/>
+    <polygon points="118,104 262,104 250,142 106,142" fill="#ffffff"/>
+    <polygon points="176,70 176,176 200,154 216,188 236,178 219,146 250,142" fill="#17090c"/>
+    <polygon points="184,90 184,157 203,140 219,172 225,169 208,137 230,134" fill="#ffffff"/>
+  </g>
+</svg>

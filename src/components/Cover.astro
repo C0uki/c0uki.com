@@ -1,0 +1,5 @@
+---
+// 作品のジャケット。絵があれば絵、なければ色の付いた四角に1〜2文字
+const { cover } = Astro.props as { cover: { src: string | null; text: string; color: string; ink: string } };
+---
+<span class="cover" style={`background:${cover.color};color:${cover.ink}`} aria-hidden="true">{cover.src ? <img src={cover.src} alt="" width="56" height="56" /> : cover.text}</span>

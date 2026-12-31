@@ -3,3 +3,5 @@ dist/
 .astro/
 .wrangler/
 .env
+# npm パッケージから写すファイル（astro.config.mjs）
+public/admin/cms/

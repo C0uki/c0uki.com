@@ -1,0 +1,34 @@
+---
+import Cover from './Cover.astro';
+import LangSwitch from './LangSwitch.astro';
+import T from './T.astro';
+import { labelOrder, labels, profile, works } from '../lib/works';
+const filters = labelOrder.map((l) => ({ l, n: works.filter((w) => w.label === l).length })).filter((f) => f.n > 0);
+---
+<aside class="library">
+  <header>
+    <h1><a href={`#${profile.id}`} data-select={profile.id}>{profile.name}</a></h1>
+    <LangSwitch />
+  </header>
+  <div class="filters js-only" role="group" aria-label="Filter / 絞り込み">
+    <button type="button" data-filter="all" aria-pressed="true"><T ja="すべて" en="All" /> {works.length}</button>
+    {filters.map(({ l, n }) => <button type="button" data-filter={l} aria-pressed="false"><T {...labels[l]} /> {n}</button>)}
+  </div>
+  <nav class="tracks" aria-label="Works / 作品">
+    <span class="cursor" aria-hidden="true"></span>
+    <ol>
+      {[{ id: profile.id, no: 0, name: '', label: '', cover: profile.cover }, ...works].map((w) => (
+        <li data-label={w.label}>
+          <a class="track" href={`#${w.id}`} data-select={w.id} aria-current={w.id === profile.id ? 'true' : undefined}>
+            <span class="no" aria-hidden="true">
+              <span class="num">{String(w.no).padStart(2, '0')}</span>
+              <svg class="eq" viewBox="0 0 22 22"><path d="M0 10h4v12H0zM6 0h4v22H6zM12 6h4v16h-4zM18 14h4v8h-4z"></path></svg>
+            </span>
+            <Cover cover={w.cover} />
+            <span class="name">{w.name || <T ja="プロフィール" en="Profile" />}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </nav>
+</aside>

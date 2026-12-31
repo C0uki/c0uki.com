@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="200" viewBox="0 0 320 200">
+  <title>trade-stocks-web</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="-10" y="-10" width="340" height="220" fill="#2459c4"/>
+    <rect x="74.5" y="80" width="7" height="90" fill="#ff6b5e"/>
+    <path d="M64 96 L92 96 C93.657 96 95 97.343 95 99 L95 147 C95 148.657 93.657 150 92 150 L64 150 C62.343 150 61 148.657 61 147 L61 99 C61 97.343 62.343 96 64 96 Z" fill="#ff6b5e"/>
+    <rect x="122.5" y="54" width="7" height="96" fill="#ffffff"/>
+    <path d="M112 74 L140 74 C141.657 74 143 75.343 143 77 L143 125 C143 126.657 141.657 128 140 128 L112 128 C110.343 128 109 126.657 109 125 L109 77 C109 75.343 110.343 74 112 74 Z" fill="#ffffff"/>
+    <rect x="170.5" y="66" width="7" height="68" fill="#ff6b5e"/>
+    <path d="M160 86 L188 86 C189.657 86 191 87.343 191 89 L191 109 C191 110.657 189.657 112 188 112 L160 112 C158.343 112 157 110.657 157 109 L157 89 C157 87.343 158.343 86 160 86 Z" fill="#ff6b5e"/>
+    <rect x="218.5" y="10" width="7" height="116" fill="#ffd23f"/>
+    <path d="M208 30 L236 30 C237.657 30 239 31.343 239 33 L239 101 C239 102.657 237.657 104 236 104 L208 104 C206.343 104 205 102.657 205 101 L205 33 C205 31.343 206.343 30 208 30 Z" fill="#ffd23f"/>
+    <rect x="-10" y="180" width="340" height="30" fill="#12337a"/>
+  </g>
+</svg>

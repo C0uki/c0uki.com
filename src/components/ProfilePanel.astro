@@ -1,0 +1,24 @@
+---
+import { Image } from 'astro:assets';
+import Ring from './Ring.astro';
+import T from './T.astro';
+import { profile as p } from '../lib/works';
+---
+<article class="panel" id={p.id} style={p.style} aria-labelledby={`${p.id}-name`} data-active tabindex="-1">
+  {p.image ? (
+    <Image class="art" src={p.image} alt="" widths={[480, 800, 1200, 1728]} sizes="(max-width: 800px) 100vw, 61vw" loading="eager" />
+  ) : (
+    <div class="art"><Ring /></div>
+  )}
+  <div class="info">
+    <h2 id={`${p.id}-name`}>{p.name}</h2>
+    <p class="desc"><T {...p.bio} /></p>
+    <div class="meta">
+      <p class="status"><T ja="連絡先" en="Contact" /></p>
+      <p class="contact">
+        {p.email && <a href={`mailto:${p.email}`}>{p.email}</a>}
+        {p.github && <a href={p.github} rel="noopener">GitHub</a>}
+      </p>
+    </div>
+  </div>
+</article>

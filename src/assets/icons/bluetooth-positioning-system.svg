@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="200" viewBox="0 0 320 200">
+  <title>bluetooth-positioning-system</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="-10" y="-10" width="340" height="220" fill="#1769aa"/>
+    <circle cx="160" cy="104" r="150" fill="#2b80c4"/>
+    <circle cx="160" cy="104" r="104" fill="#57a6de"/>
+    <circle cx="160" cy="104" r="60" fill="#b9e0f7"/>
+    <circle cx="160" cy="83.2" r="16.8" fill="#0c2f55"/>
+    <path d="M131.2 136 C131.2 118.327 144.094 104 160 104 C175.906 104 188.8 118.327 188.8 136 Z" fill="#0c2f55"/>
+    <circle cx="92" cy="45.88" r="10.92" fill="#ffd23f"/>
+    <path d="M73.28 80.2 C73.28 68.712 81.661 59.4 92 59.4 C102.339 59.4 110.72 68.712 110.72 80.2 Z" fill="#ffd23f"/>
+    <circle cx="236" cy="59.88" r="10.92" fill="#ffffff"/>
+    <path d="M217.28 94.2 C217.28 82.712 225.661 73.4 236 73.4 C246.339 73.4 254.72 82.712 254.72 94.2 Z" fill="#ffffff"/>
+    <circle cx="216" cy="147.88" r="10.92" fill="#ff7a59"/>
+    <path d="M197.28 182.2 C197.28 170.712 205.661 161.4 216 161.4 C226.339 161.4 234.72 170.712 234.72 182.2 Z" fill="#ff7a59"/>
+    <circle cx="96" cy="141.88" r="10.92" fill="#ffffff"/>
+    <path d="M77.28 176.2 C77.28 164.712 85.661 155.4 96 155.4 C106.339 155.4 114.72 164.712 114.72 176.2 Z" fill="#ffffff"/>
+  </g>
+</svg>

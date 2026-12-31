@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="200" viewBox="0 0 320 200">
+  <title>ohagey</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="-10" y="-10" width="340" height="220" fill="#4a2f3f"/>
+    <ellipse cx="160" cy="146" rx="98" ry="34" fill="#f4e6cf"/>
+    <ellipse cx="160" cy="140" rx="78" ry="22" fill="#dcc6a6"/>
+    <path d="M172 48 C196 22 236 26 252 44 C236 72 200 78 172 48 Z" fill="#7fa650"/>
+    <ellipse cx="204" cy="104" rx="46" ry="38" fill="#d9a03f"/>
+    <ellipse cx="116" cy="108" rx="48" ry="40" fill="#9c4a5e"/>
+    <ellipse cx="160" cy="122" rx="46" ry="36" fill="#7a3047"/>
+    <ellipse cx="142" cy="110" rx="5" ry="3.6" fill="#b9687c"/>
+    <ellipse cx="164" cy="102" rx="5" ry="3.6" fill="#b9687c"/>
+    <ellipse cx="184" cy="114" rx="5" ry="3.6" fill="#b9687c"/>
+    <ellipse cx="158" cy="124" rx="5" ry="3.6" fill="#b9687c"/>
+    <ellipse cx="178" cy="134" rx="5" ry="3.6" fill="#b9687c"/>
+    <ellipse cx="142" cy="134" rx="5" ry="3.6" fill="#b9687c"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "Couki",
+  "bio": {
+    "ja": "Windows で毎日使うものを、自分の手で作り直すのが好きです。IME やデスクトップシェルのような低いレイヤーから、ブラウザで遊べるゲームや Web アプリまで作っています。よく使う言語は Rust / TypeScript / Python です。",
+    "en": "I like rebuilding the tools I use every day on Windows with my own hands — from low-level pieces such as an IME and a desktop shell to browser games and web apps. My main languages are Rust, TypeScript and Python."
+  },
+  "email": "contact@c0uki.com",
+  "github": "https://github.com/C0uki",
+  "image": "/src/assets/works/profile.webp",
+  "icon": "/src/assets/icons/profile.webp",
+  "colors": {
+    "background": "#1C2F3A",
+    "accent": "#6FA3F0"
+  }
+}

@@ -1,0 +1,50 @@
+---
+// 再生バー。▶ は公開ページ（なければ GitHub）を開く。プロフィールでは最初の作品へ進む
+import Cover from './Cover.astro';
+import T from './T.astro';
+import { profile, works } from '../lib/works';
+const data = [
+  { id: profile.id, name: profile.name, label: '', cover: profile.cover, play: null, hint: 'start', github: profile.github || null },
+  ...works.map(({ id, name, label, cover, play, hint, github }) => ({ id, name, label, cover, play, hint, github })),
+];
+---
+<section class="player js-only" aria-label="Player / 再生バー" data-hint="start">
+  <a class="now" href={`#${profile.id}`} data-now>
+    <Cover cover={profile.cover} />
+    <span class="now-text">
+      <span class="now-name" data-now-name>{profile.name}</span>
+      <span class="hint">
+        <span data-for="start"><T ja="▶ で作品を見る" en="▶ to browse the works" /></span>
+        <span data-for="site"><T ja="▶ で公開ページを開く" en="▶ to open the live site" /></span>
+        <span data-for="github"><T ja="▶ で GitHub を開く" en="▶ to open GitHub" /></span>
+        <span data-for="none"><T ja="公開ページはありません" en="No public page" /></span>
+      </span>
+    </span>
+  </a>
+  <div class="controls">
+    <button type="button" data-step="-1">
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M0 0h3v18H0zM18 0v18L4 9z"></path></svg>
+      <span class="sr"><T ja="前の作品" en="Previous" /></span>
+    </button>
+    <a class="play" role="button" data-play href={works[0] ? `#${works[0].id}` : undefined}>
+      <svg viewBox="0 0 17 20" aria-hidden="true"><path d="M0 0v20l17-10z"></path></svg>
+      <span class="sr">
+        <span data-for="start"><T ja="最初の作品を見る" en="Go to the first work" /></span>
+        <span data-for="site"><T ja="公開ページを開く" en="Open the live site" /></span>
+        <span data-for="github"><T ja="GitHub を開く" en="Open GitHub" /></span>
+        <span data-for="none"><T ja="公開ページはありません" en="No public page" /></span>
+      </span>
+    </a>
+    <button type="button" data-step="1">
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M15 0h3v18h-3zM0 0v18l14-9z"></path></svg>
+      <span class="sr"><T ja="次の作品" en="Next" /></span>
+    </button>
+  </div>
+  <div class="seek">
+    <span data-pos>0</span>
+    <input type="range" min="0" max={works.length} value="0" step="1" aria-label="Work / 作品" aria-valuetext={profile.name} data-seek />
+    <span data-count>{works.length}</span>
+  </div>
+  <a class="github" href={profile.github} rel="noopener" data-github>GitHub</a>
+  <script type="application/json" id="player-data" is:inline set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+</section>

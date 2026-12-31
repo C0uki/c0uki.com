@@ -42,7 +42,7 @@ npm run check    # 型の検査
 
 - `label` は `released`（公開中）/ `developing`（開発中）/ `planned`（構想中）。並び順はこの順で、同じラベルの中は `projects.json` に書いた順です。
 - `hold: true` の作品は表示されません。
-- ▶ は公開ページを開きます。公開ページがなければ GitHub を開き、どちらもなければ押せません。
+- 公開ページと GitHub は、作品画面の「公開ページを開く」「GitHub を開く」ボタンから開きます。入力していないほうのボタンは出ません。再生バーは作品を選ぶためだけに使います。
 - `image` は横長（16:10 くらい）がおすすめです。空なら、ジャケット（`cover`）の絵を大きく表示します。
 - `cover.icon` は一覧と再生バーに出る絵です。SVG / PNG / JPEG / WebP が使えます。320×200 の横長で描き、中央の正方形だけで絵が成り立つようにすると、一覧でも大きな画面でもきれいに出ます。正方形の画像も使えます。空なら `cover.text` の文字を出します。
 - 今のアイコンは ArtCraft の [VectorCraft](https://getartcraft.com/apps/vectorcraft) で描いた SVG です。

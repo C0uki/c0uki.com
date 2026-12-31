@@ -67,7 +67,7 @@ singletons:
             label: リンク
             widget: object
             fields:
-              - { name: site, label: 公開ページ, widget: string, type: url, required: false, hint: ▶ を押すと開きます。空なら GitHub を開きます。 }
+              - { name: site, label: 公開ページ, widget: string, type: url, required: false, hint: 「公開ページを開く」ボタンの行き先。空ならボタンは出ません。 }
               - { name: github, label: GitHub, widget: string, type: url, required: false }
           - { name: image, label: 画面の画像, widget: image, required: false, accept: 'image/png,image/jpeg,image/webp,image/avif', hint: 横長（16:10 くらい）がおすすめ。空ならジャケットの絵を大きく表示します。 }
           - name: cover

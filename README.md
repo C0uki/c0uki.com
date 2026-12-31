@@ -32,6 +32,7 @@ npm run check    # 型の検査
 | `src/assets/icons/` | 作品のアイコン（一覧・再生バー・画像のない作品の画面） |
 | `src/lib/palette.ts` | 配色の計算 |
 | `src/lib/works.ts` | データを画面用にまとめる処理 |
+| `src/lib/phrases.ts` | 日本語を文節で改行するための区切り（[BudouX](https://github.com/google/budoux)） |
 | `src/components/` | `TrackList`（一覧）、`WorkPanel` / `ProfilePanel`（右の画面）、`PlayerBar`（再生バー）、`T`（日英の文） |
 | `src/scripts/player.ts` | 作品の切り替え、キー操作、絞り込み |
 | `public/admin/config.yml` | 管理画面の項目 |

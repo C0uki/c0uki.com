@@ -11,7 +11,7 @@ npm run check    # 型の検査
 
 ## 管理画面で編集する
 
-<https://c0uki.com/admin/> で、作品とプロフィールを編集できます（[Sveltia CMS](https://sveltiacms.app/)）。保存すると `main` ブランチにコミットされ、Cloudflare Pages のビルドが終わるとサイトに出ます。元に戻したいときは、GitHub でそのコミットを取り消します。
+<https://c0uki.com/esd/> で、作品とプロフィールを編集できます（[Sveltia CMS](https://sveltiacms.app/)）。保存すると `main` ブランチにコミットされ、Cloudflare Pages のビルドが終わるとサイトに出ます。元に戻したいときは、GitHub でそのコミットを取り消します。
 
 ### 最初の1回: アクセストークンを作る
 
@@ -35,9 +35,9 @@ npm run check    # 型の検査
 | `src/lib/phrases.ts` | 日本語を文節で改行するための区切り（[BudouX](https://github.com/google/budoux)） |
 | `src/components/` | `TrackList`（一覧）、`WorkPanel` / `ProfilePanel`（右の画面）、`PlayerBar`（再生バー）、`T`（日英の文） |
 | `src/scripts/player.ts` | 作品の切り替え、キー操作、絞り込み |
-| `public/admin/config.yml` | 管理画面の項目 |
+| `public/esd/config.yml` | 管理画面の項目 |
 
-`public/admin/cms/` は、ビルドや開発サーバーの起動時に npm パッケージから写されるファイルです。
+`public/esd/cms/` は、ビルドや開発サーバーの起動時に npm パッケージから写されるファイルです。
 
 ## 作品の決まり
 

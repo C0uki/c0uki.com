@@ -1,0 +1,109 @@
+# c0uki.com の管理画面（Sveltia CMS）の設定
+backend:
+  name: github
+  repo: C0uki/c0uki.com
+  branch: main
+  auth_methods: [token]
+  commit_messages:
+    create: '{{collection}}「{{slug}}」を追加（管理画面）'
+    update: '{{collection}}「{{slug}}」を更新（管理画面）'
+    uploadMedia: '画像「{{path}}」を追加（管理画面）'
+    deleteMedia: '画像「{{path}}」を削除（管理画面）'
+
+site_url: https://c0uki.com
+display_url: https://c0uki.com
+
+media_folder: src/assets/works
+public_folder: /src/assets/works
+media_libraries:
+  default:
+    config:
+      max_file_size: 20000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 88
+          width: 1920
+
+singletons:
+  - name: projects
+    label: 作品
+    icon: library_music
+    file: src/data/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: 作品
+        label_singular: 作品
+        widget: list
+        collapsed: true
+        summary: '{{name}}'
+        thumbnail: image
+        hint: 上から順に並びます。サイトでは「公開中 → 開発中 → 構想中」の順にまとまり、その中がここでの順番になります。
+        fields:
+          - { name: name, label: 名前, widget: string }
+          - name: id
+            label: 'ID（URL の # に付く名前）'
+            widget: string
+            hint: 半角の小文字・数字・ハイフン。例 my-app。あとから変えると、共有済みのリンクが切れます。
+            pattern: ['^[a-z0-9][a-z0-9-]*$', '半角の小文字・数字・ハイフンで入力してください']
+          - name: label
+            label: 状態
+            widget: select
+            default: released
+            options:
+              - { label: 公開中, value: released }
+              - { label: 開発中, value: developing }
+              - { label: 構想中, value: planned }
+          - { name: hold, label: サイトに表示しない, widget: boolean, default: false, required: false }
+          - name: description
+            label: 説明
+            widget: object
+            fields:
+              - { name: ja, label: 日本語, widget: text }
+              - { name: en, label: 英語, widget: text }
+          - { name: tags, label: タグ, widget: list, required: false }
+          - name: links
+            label: リンク
+            widget: object
+            fields:
+              - { name: site, label: 公開ページ, widget: string, type: url, required: false, hint: ▶ を押すと開きます。空なら GitHub を開きます。 }
+              - { name: github, label: GitHub, widget: string, type: url, required: false }
+          - { name: image, label: 画面の画像, widget: image, required: false, accept: 'image/png,image/jpeg,image/webp,image/avif', hint: 横長（16:10 くらい）がおすすめ。空ならジャケットを大きく表示します。 }
+          - name: cover
+            label: ジャケット
+            widget: object
+            fields:
+              - { name: text, label: 文字（1〜2文字）, widget: string, required: false, pattern: ['^.{0,2}$', '2文字までにしてください'] }
+              - { name: color, label: 色, widget: color, allowInput: true, default: '#46546B' }
+          - name: colors
+            label: 配色（空なら画像から自動）
+            widget: object
+            collapsed: true
+            fields:
+              - { name: background, label: 背景色, widget: color, allowInput: true, required: false }
+              - { name: accent, label: 差し色, widget: color, allowInput: true, required: false }
+
+  - name: profile
+    label: プロフィール
+    icon: person
+    file: src/data/profile.json
+    format: json
+    fields:
+      - { name: name, label: 名前, widget: string }
+      - name: bio
+        label: 自己紹介
+        widget: object
+        fields:
+          - { name: ja, label: 日本語, widget: text }
+          - { name: en, label: 英語, widget: text }
+      - { name: email, label: メールアドレス, widget: string, type: email }
+      - { name: github, label: GitHub, widget: string, type: url }
+      - { name: image, label: 最初に出る画像, widget: image, required: false, accept: 'image/png,image/jpeg,image/webp,image/avif', hint: 空なら「C」の輪の絵を表示します。 }
+      - name: colors
+        label: 配色（空なら画像から自動）
+        widget: object
+        collapsed: true
+        fields:
+          - { name: background, label: 背景色, widget: color, allowInput: true, required: false }
+          - { name: accent, label: 差し色, widget: color, allowInput: true, required: false }

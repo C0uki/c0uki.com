@@ -6,9 +6,22 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check": "astro check"
   },
   "dependencies": {
-    "astro": "^5.0.0"
+    "@fontsource/dela-gothic-one": "^6.0.1",
+    "@fontsource/zen-kaku-gothic-new": "^6.0.1",
+    "@sveltia/cms": "^5.28.0",
+    "astro": "^5.0.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.6",
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "@astrojs/language-server": "2.16.2"
   }
 }

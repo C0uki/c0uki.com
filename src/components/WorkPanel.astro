@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import T from './T.astro';
+import { labels, type Work } from '../lib/works';
+const { work: w } = Astro.props as { work: Work };
+---
+<article class="panel" id={w.id} style={w.style} aria-labelledby={`${w.id}-name`} tabindex="-1">
+  {w.image ? (
+    <Image class="art" src={w.image} alt="" widths={[480, 800, 1200, 1728]} sizes="(max-width: 800px) 100vw, 61vw" loading="lazy" />
+  ) : (
+    <div class="art art-text" style={`background:${w.cover.color};color:${w.cover.ink}`} aria-hidden="true">{w.cover.text}</div>
+  )}
+  <div class="info">
+    <h2 id={`${w.id}-name`}>{w.name}</h2>
+    <p class="desc"><T {...w.description} /></p>
+    <div class="meta">
+      <p class="status"><T {...labels[w.label]} /></p>
+      {w.tags.length > 0 && <ul class="tags">{w.tags.map((t) => <li>{t}</li>)}</ul>}
+      {/* ふだんは再生バーにあるリンク。JavaScript が動かないときだけここに出す */}
+      <p class="plain-links">
+        {w.site && <a href={w.site} rel="noopener"><T ja="公開ページ" en="Live site" /></a>}
+        {w.github && <a href={w.github} rel="noopener">GitHub</a>}
+      </p>
+    </div>
+  </div>
+</article>

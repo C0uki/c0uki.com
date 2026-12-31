@@ -4,4 +4,4 @@ dist/
 .wrangler/
 .env
 # npm パッケージから写すファイル（astro.config.mjs）
-public/admin/cms/
+public/esd/cms/

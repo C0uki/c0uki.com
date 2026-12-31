@@ -11,7 +11,7 @@ export interface Colors {
   accent?: string | null;
 }
 
-/** 管理画面（/admin）は空欄を "" で保存する。空欄は「なし」として扱う */
+/** 管理画面（/esd）は空欄を "" で保存する。空欄は「なし」として扱う */
 export interface Project {
   id: string;
   name: string;

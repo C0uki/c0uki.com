@@ -3,7 +3,7 @@ interface Track {
   id: string;
   name: string;
   label: string;
-  cover: { text: string; color: string; ink: string };
+  cover: { src: string | null; text: string; color: string; ink: string };
   play: string | null;
   hint: 'start' | 'site' | 'github' | 'none';
   github: string | null;
@@ -71,7 +71,12 @@ function renderBar() {
   $('[data-now-name]').textContent = current.name;
   $<HTMLAnchorElement>('[data-now]').href = `#${current.id}`;
   const cover = player.querySelector<HTMLElement>('.cover')!;
-  cover.textContent = current.cover.text;
+  if (current.cover.src) {
+    const img = cover.querySelector('img') ?? new Image(56, 56);
+    img.alt = '';
+    img.src = current.cover.src;
+    cover.replaceChildren(img);
+  } else cover.textContent = current.cover.text;
   cover.style.background = current.cover.color;
   cover.style.color = current.cover.ink;
 }

@@ -69,12 +69,20 @@ singletons:
             fields:
               - { name: site, label: 公開ページ, widget: string, type: url, required: false, hint: ▶ を押すと開きます。空なら GitHub を開きます。 }
               - { name: github, label: GitHub, widget: string, type: url, required: false }
-          - { name: image, label: 画面の画像, widget: image, required: false, accept: 'image/png,image/jpeg,image/webp,image/avif', hint: 横長（16:10 くらい）がおすすめ。空ならジャケットを大きく表示します。 }
+          - { name: image, label: 画面の画像, widget: image, required: false, accept: 'image/png,image/jpeg,image/webp,image/avif', hint: 横長（16:10 くらい）がおすすめ。空ならジャケットの絵を大きく表示します。 }
           - name: cover
             label: ジャケット
             widget: object
             fields:
-              - { name: text, label: 文字（1〜2文字）, widget: string, required: false, pattern: ['^.{0,2}$', '2文字までにしてください'] }
+              - name: icon
+                label: アイコン画像
+                widget: image
+                required: false
+                accept: 'image/svg+xml,image/png,image/jpeg,image/webp'
+                media_folder: /src/assets/icons
+                public_folder: /src/assets/icons
+                hint: 一覧と再生バーに出る絵。正方形か、まん中に絵のある横長（16:10）の画像。
+              - { name: text, label: 画像がないときの文字（1〜2文字）, widget: string, required: false, pattern: ['^.{0,2}$', '2文字までにしてください'] }
               - { name: color, label: 色, widget: color, allowInput: true, default: '#46546B' }
           - name: colors
             label: 配色（空なら画像から自動）
@@ -100,6 +108,14 @@ singletons:
       - { name: email, label: メールアドレス, widget: string, type: email }
       - { name: github, label: GitHub, widget: string, type: url }
       - { name: image, label: 最初に出る画像, widget: image, required: false, accept: 'image/png,image/jpeg,image/webp,image/avif', hint: 空なら「C」の輪の絵を表示します。 }
+      - name: icon
+        label: アイコン画像
+        widget: image
+        required: false
+        accept: 'image/svg+xml,image/png,image/jpeg,image/webp'
+        media_folder: /src/assets/icons
+        public_folder: /src/assets/icons
+        hint: 一覧と再生バーに出る正方形の画像。空なら「最初に出る画像」の中央を使います。
       - name: colors
         label: 配色（空なら画像から自動）
         widget: object

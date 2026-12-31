@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="200" viewBox="0 0 320 200">
+  <title>zibunconnect-presentation</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="-10" y="-10" width="340" height="220" fill="#0e88c9"/>
+    <path d="M160 140 L122 196 M160 140 L198 196" fill="none" stroke="#083b5c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M73 22 L247 22 C250.866 22 254 25.134 254 29 L254 29 C254 32.866 250.866 36 247 36 L73 36 C69.134 36 66 32.866 66 29 L66 29 C66 25.134 69.134 22 73 22 Z" fill="#083b5c"/>
+    <rect x="76" y="34" width="168" height="112" fill="#ffffff"/>
+    <circle cx="122" cy="90" r="34" fill="#ffd23f"/>
+    <path d="M122 56 C134.146 56.002 145.369 62.483 151.441 73.002 C157.514 83.521 157.513 96.481 151.44 107 L122.01 90 C122.01 89.997 122.009 89.995 122.007 89.993 C122.005 89.991 122.003 89.99 122 89.99 Z" fill="#f0593e"/>
+    <path d="M176 64 L222 64 C225.314 64 228 66.686 228 70 L228 71 C228 74.314 225.314 77 222 77 L176 77 C172.686 77 170 74.314 170 71 L170 70 C170 66.686 172.686 64 176 64 Z" fill="#0e88c9"/>
+    <path d="M176 86 L206 86 C209.314 86 212 88.686 212 92 L212 93 C212 96.314 209.314 99 206 99 L176 99 C172.686 99 170 96.314 170 93 L170 92 C170 88.686 172.686 86 176 86 Z" fill="#9cd3f0"/>
+    <line x1="262" y1="178" x2="206" y2="122" fill="none" stroke="#f0593e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

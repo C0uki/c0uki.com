@@ -20,6 +20,7 @@
       },
       "image": "/src/assets/works/beautiful-wallpaper.webp",
       "cover": {
+        "icon": "/src/assets/icons/beautiful-wallpaper.svg",
         "text": "壁",
         "color": "#C2476F"
       },
@@ -48,6 +49,7 @@
       },
       "image": "/src/assets/works/ai-loop-synth-studio.webp",
       "cover": {
+        "icon": "/src/assets/icons/ai-loop-synth-studio.svg",
         "text": "♪",
         "color": "#1F7AE0"
       },
@@ -76,6 +78,7 @@
       },
       "image": "/src/assets/works/assassin-web.webp",
       "cover": {
+        "icon": "/src/assets/icons/assassin-web.svg",
         "text": "刃",
         "color": "#8A3F55"
       },
@@ -103,6 +106,7 @@
       },
       "image": "/src/assets/works/dentya.webp",
       "cover": {
+        "icon": "/src/assets/icons/dentya.svg",
         "text": "鉄",
         "color": "#262B3A"
       },
@@ -131,6 +135,7 @@
       },
       "image": "/src/assets/works/web-moba.webp",
       "cover": {
+        "icon": "/src/assets/icons/web-moba.svg",
         "text": "M",
         "color": "#2D7A4B"
       },
@@ -158,6 +163,7 @@
       },
       "image": "/src/assets/works/slot-web.webp",
       "cover": {
+        "icon": "/src/assets/icons/slot-web.svg",
         "text": "7",
         "color": "#5B34B0"
       },
@@ -187,6 +193,7 @@
       },
       "image": "/src/assets/works/trade-stocks-web.webp",
       "cover": {
+        "icon": "/src/assets/icons/trade-stocks-web.svg",
         "text": "株",
         "color": "#2459C4"
       },
@@ -213,6 +220,7 @@
       },
       "image": "/src/assets/works/poker-online-web.webp",
       "cover": {
+        "icon": "/src/assets/icons/poker-online-web.svg",
         "text": "♠",
         "color": "#125A43"
       },
@@ -241,6 +249,7 @@
       },
       "image": "/src/assets/works/zibunconnect-web.webp",
       "cover": {
+        "icon": "/src/assets/icons/zibunconnect-web.svg",
         "text": "じ",
         "color": "#E08A00"
       },
@@ -269,6 +278,7 @@
       },
       "image": "/src/assets/works/zibunconnect-presentation.webp",
       "cover": {
+        "icon": "/src/assets/icons/zibunconnect-presentation.svg",
         "text": "発",
         "color": "#0E88C9"
       },
@@ -296,6 +306,7 @@
       },
       "image": "/src/assets/works/cool-ui.webp",
       "cover": {
+        "icon": "/src/assets/icons/cool-ui.svg",
         "text": "UI",
         "color": "#C81E2B"
       },
@@ -325,6 +336,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/pc-login-control.svg",
         "text": "PC",
         "color": "#46546B"
       },
@@ -353,6 +365,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/p2p-tethering-camera.svg",
         "text": "撮",
         "color": "#7A5A2E"
       },
@@ -381,6 +394,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/rovyl.svg",
         "text": "輪",
         "color": "#6B4FC9"
       },
@@ -410,6 +424,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/ohagey.svg",
         "text": "お",
         "color": "#4A2F3F"
       },
@@ -437,6 +452,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/youtube-ambilight.svg",
         "text": "光",
         "color": "#B5391F"
       },
@@ -464,6 +480,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/spam-hunter.svg",
         "text": "S",
         "color": "#5E7415"
       },
@@ -492,6 +509,7 @@
       },
       "image": "/src/assets/works/twitch-gacha.webp",
       "cover": {
+        "icon": "/src/assets/icons/twitch-gacha.svg",
         "text": "T",
         "color": "#7D3CF0"
       },
@@ -519,6 +537,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/aifilm.svg",
         "text": "映",
         "color": "#24606B"
       },
@@ -546,6 +565,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/wifi.svg",
         "text": "Wi",
         "color": "#3C7D8C"
       },
@@ -573,6 +593,7 @@
       },
       "image": "",
       "cover": {
+        "icon": "/src/assets/icons/bluetooth-positioning-system.svg",
         "text": "B",
         "color": "#1769AA"
       },

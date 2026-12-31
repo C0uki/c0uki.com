@@ -23,8 +23,8 @@ export interface Project {
   links?: { site?: string | null; github?: string | null };
   /** 例: /src/assets/works/dentya.webp */
   image?: string | null;
-  /** 一覧に出るジャケット。文字は1〜2文字 */
-  cover?: { text?: string | null; color?: string | null };
+  /** 一覧に出るジャケット。icon がないときは文字（1〜2文字）を出す */
+  cover?: { icon?: string | null; text?: string | null; color?: string | null };
   colors?: Colors;
 }
 
@@ -34,5 +34,7 @@ export interface Profile {
   email: string;
   github: string;
   image?: string | null;
+  /** 一覧と再生バーに出る正方形の画像。空なら image の中央 */
+  icon?: string | null;
   colors?: Colors;
 }

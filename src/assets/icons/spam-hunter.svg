@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="200" viewBox="0 0 320 200">
+  <title>spam-hunter</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="-10" y="-10" width="340" height="220" fill="#5e7415"/>
+    <path d="M88 20 L232 20 C243.046 20 252 28.954 252 40 L252 128 C252 139.046 243.046 148 232 148 L138 148 L96 186 L96 148 L88 148 C76.954 148 68 139.046 68 128 L68 40 C68 28.954 76.954 20 88 20 Z" fill="#fff7dc"/>
+    <circle cx="160" cy="84" r="38" fill="none" stroke="#d6402b" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M160 30 L160 62 M160 106 L160 138 M106 84 L138 84 M182 84 L214 84" fill="none" stroke="#d6402b" stroke-width="11" stroke-linejoin="round"/>
+    <circle cx="160" cy="84" r="8" fill="#2b330c"/>
+  </g>
+</svg>

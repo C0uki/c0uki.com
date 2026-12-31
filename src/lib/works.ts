@@ -2,12 +2,16 @@
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
 import type { Label, Profile, Project } from '../data/types';
 import projectsJson from '../data/projects.json';
 import profileJson from '../data/profile.json';
 import { cssVars, inkOn, makePalette, safeHex } from './palette';
 
-const files = import.meta.glob<{ default: ImageMetadata }>('/src/assets/works/*.{png,jpg,jpeg,webp,avif}', { eager: true });
+const files = import.meta.glob<{ default: ImageMetadata }>(
+  ['/src/assets/works/*.{png,jpg,jpeg,webp,avif}', '/src/assets/icons/*.{svg,png,jpg,jpeg,webp,avif}'],
+  { eager: true },
+);
 
 /** 画像が見つからないときはビルドを止めず、画像なしとして表示する */
 function findImage(src?: string | null): { file?: string; image?: ImageMetadata } {
@@ -19,6 +23,13 @@ function findImage(src?: string | null): { file?: string; image?: ImageMetadata 
     return {};
   }
   return { file, image: files[key].default };
+}
+
+/** 一覧と再生バーに出す小さな絵の URL。SVG はそのまま、写真などは正方形に縮める */
+async function thumb(image?: ImageMetadata): Promise<string | null> {
+  if (!image) return null;
+  if (image.format === 'svg') return image.src;
+  return (await getImage({ src: image, width: 168, height: 168, fit: 'cover' })).src;
 }
 
 export const PROFILE_ID = 'profile';
@@ -46,6 +57,7 @@ export const works = await Promise.all(
   shown.map((p) => ({ ...p, id: uniqueId(p.id) })).map(async (p, i) => {
     const { file, image } = findImage(p.image);
     const color = safeHex(p.cover?.color, '#46546B');
+    const { image: icon } = findImage(p.cover?.icon);
     const site = p.links?.site || null;
     const github = p.links?.github || null;
     return {
@@ -60,7 +72,8 @@ export const works = await Promise.all(
       play: site ?? github,
       hint: site ? 'site' : github ? 'github' : 'none',
       image,
-      cover: { text: p.cover?.text || [...p.name][0], color, ink: inkOn(color) },
+      icon,
+      cover: { src: await thumb(icon), text: p.cover?.text || [...p.name][0], color, ink: inkOn(color) },
       style: cssVars(await makePalette({ file, cover: color, background: p.colors?.background, accent: p.colors?.accent })),
     };
   }),
@@ -73,7 +86,8 @@ export const profile = {
   ...me,
   id: PROFILE_ID,
   image,
-  cover: { text: [...me.name][0], color: '#2B8A73', ink: '#ffffff' },
+  // 画像がなければ、favicon と同じ「C」の輪
+  cover: { src: (await thumb(findImage(me.icon).image ?? image)) ?? '/favicon.svg', text: [...me.name][0], color: '#0F4A49', ink: '#ffffff' },
   style: cssVars(
     await makePalette({
       file,

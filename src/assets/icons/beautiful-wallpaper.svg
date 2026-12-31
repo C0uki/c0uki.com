@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="200" viewBox="0 0 320 200">
+  <title>beautiful-wallpaper</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect x="-10" y="-10" width="340" height="220" fill="#c2476f"/>
+    <path d="M86 32 L234 32 C241.732 32 248 38.268 248 46 L248 154 C248 161.732 241.732 168 234 168 L86 168 C78.268 168 72 161.732 72 154 L72 46 C72 38.268 78.268 32 86 32 Z" fill="#ffe9dc"/>
+    <rect x="84" y="58" width="152" height="98" fill="#4b1f55"/>
+    <circle cx="186" cy="96" r="24" fill="#ffb347"/>
+    <polygon points="84,156 84,128 124,84 172,156" fill="#f27a8e"/>
+    <polygon points="138,156 190,108 236,148 236,156" fill="#8e2f63"/>
+    <circle cx="90" cy="45" r="5" fill="#c2476f"/>
+    <circle cx="106" cy="45" r="5" fill="#ffb347"/>
+    <circle cx="122" cy="45" r="5" fill="#4b1f55"/>
+  </g>
+</svg>

@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
 import Ring from './Ring.astro';
 import T from './T.astro';
 import { profile as p } from '../lib/works';
@@ -15,9 +16,9 @@ import { profile as p } from '../lib/works';
     <p class="desc"><T {...p.bio} /></p>
     <div class="meta">
       <p class="status"><T ja="連絡先" en="Contact" /></p>
-      <p class="contact">
-        {p.email && <a href={`mailto:${p.email}`}>{p.email}</a>}
-        {p.github && <a href={p.github} rel="noopener">GitHub</a>}
+      <p class="links">
+        {p.email && <a href={`mailto:${p.email}`}><Icon name="mail" />{p.email}</a>}
+        {p.github && <a href={p.github} rel="noopener"><T ja="GitHub を開く" en="Open GitHub" /><Icon name="open" /></a>}
       </p>
     </div>
   </div>

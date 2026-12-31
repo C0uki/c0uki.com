@@ -5,6 +5,7 @@ import ProfilePanel from '../components/ProfilePanel.astro';
 import WorkPanel from '../components/WorkPanel.astro';
 import PlayerBar from '../components/PlayerBar.astro';
 import LangSwitch from '../components/LangSwitch.astro';
+import Icon from '../components/Icon.astro';
 import T from '../components/T.astro';
 import { profile, works } from '../lib/works';
 ---
@@ -12,7 +13,7 @@ import { profile, works } from '../lib/works';
   <TrackList />
   <main class="stage">
     <div class="stage-head js-only">
-      <a href="#" data-back>‹ <T ja="一覧" en="All works" /></a>
+      <a href="#" data-back><Icon name="back" /><T ja="一覧" en="All works" /></a>
       <LangSwitch />
     </div>
     <ProfilePanel />

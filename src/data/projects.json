@@ -50,7 +50,7 @@
       "image": "/src/assets/works/ai-loop-synth-studio.webp",
       "cover": {
         "icon": "/src/assets/icons/ai-loop-synth-studio.svg",
-        "text": "♪",
+        "text": "LS",
         "color": "#1F7AE0"
       },
       "colors": {
@@ -221,7 +221,7 @@
       "image": "/src/assets/works/poker-online-web.webp",
       "cover": {
         "icon": "/src/assets/icons/poker-online-web.svg",
-        "text": "♠",
+        "text": "PH",
         "color": "#125A43"
       },
       "colors": {
@@ -256,63 +256,6 @@
       "colors": {
         "background": "",
         "accent": "#B3202A"
-      }
-    },
-    {
-      "name": "じぶんコネクト 発表スライド",
-      "id": "zibunconnect-presentation",
-      "label": "released",
-      "hold": false,
-      "description": {
-        "ja": "「じぶんコネクト」を紹介する、Web ページ形式の発表スライド。キーボードやクリックで進みます。",
-        "en": "Presentation slides for \"Jibun Connect\", built as a web page and navigated with the keyboard or clicks."
-      },
-      "tags": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "links": {
-        "site": "https://zibunconnect-presentation.c0uki.com",
-        "github": ""
-      },
-      "image": "/src/assets/works/zibunconnect-presentation.webp",
-      "cover": {
-        "icon": "/src/assets/icons/zibunconnect-presentation.svg",
-        "text": "発",
-        "color": "#0E88C9"
-      },
-      "colors": {
-        "background": "",
-        "accent": "#B3202A"
-      }
-    },
-    {
-      "name": "Cool UI ガイド",
-      "id": "cool-ui",
-      "label": "released",
-      "hold": false,
-      "description": {
-        "ja": "ゲームのような UI のデザイン言語集。ダッシュボード風・ペルソナ風・妖怪ウォッチ風の3つのガイドを収めています。",
-        "en": "A collection of game-like UI design languages, with three guides: dashboard style, Persona style and Yo-kai Watch style."
-      },
-      "tags": [
-        "HTML",
-        "CSS"
-      ],
-      "links": {
-        "site": "https://cool-ui.c0uki.com",
-        "github": ""
-      },
-      "image": "/src/assets/works/cool-ui.webp",
-      "cover": {
-        "icon": "/src/assets/icons/cool-ui.svg",
-        "text": "UI",
-        "color": "#C81E2B"
-      },
-      "colors": {
-        "background": "",
-        "accent": ""
       }
     },
     {

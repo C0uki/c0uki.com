@@ -69,8 +69,6 @@ export const works = await Promise.all(
       tags: (p.tags ?? []).filter((t) => t.trim()),
       site,
       github,
-      play: site ?? github,
-      hint: site ? 'site' : github ? 'github' : 'none',
       image,
       icon,
       cover: { src: await thumb(icon), text: p.cover?.text || [...p.name][0], color, ink: inkOn(color) },

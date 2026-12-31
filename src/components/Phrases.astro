@@ -1,0 +1,5 @@
+---
+import { phrases } from '../lib/phrases';
+const { text } = Astro.props as { text: string };
+---
+{phrases(text).map((p, i) => <Fragment>{i > 0 && <wbr />}{p}</Fragment>)}

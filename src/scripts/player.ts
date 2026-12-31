@@ -4,9 +4,6 @@ interface Track {
   name: string;
   label: string;
   cover: { src: string | null; text: string; color: string; ink: string };
-  play: string | null;
-  hint: 'start' | 'site' | 'github' | 'none';
-  github: string | null;
 }
 
 const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
@@ -14,8 +11,6 @@ const tracks: Track[] = JSON.parse($('#player-data').textContent!);
 const root = document.documentElement;
 const player = $('.player');
 const seek = $<HTMLInputElement>('[data-seek]');
-const play = $<HTMLAnchorElement>('[data-play]');
-const github = $<HTMLAnchorElement>('[data-github]');
 const cursor = $('.cursor');
 const list = $('.tracks');
 const steps = [...document.querySelectorAll<HTMLButtonElement>('[data-step]')];
@@ -60,13 +55,7 @@ function renderBar() {
   steps[0].disabled = i <= 0;
   steps[1].disabled = i >= v.length - 1;
 
-  player.dataset.hint = current.hint;
-  const href = current.hint === 'start' ? v[1] && `#${v[1].id}` : current.play;
-  if (href) play.href = href;
-  else play.removeAttribute('href');
-  play.setAttribute('aria-disabled', String(!href));
-  github.hidden = !current.github;
-  if (current.github) github.href = current.github;
+  player.querySelectorAll<HTMLElement>('[data-kind]').forEach((k) => { k.hidden = k.dataset.kind !== current.label; });
 
   $('[data-now-name]').textContent = current.name;
   $<HTMLAnchorElement>('[data-now]').href = `#${current.id}`;

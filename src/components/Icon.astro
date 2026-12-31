@@ -1,0 +1,10 @@
+---
+// ボタンの中の線のアイコン。環境で絵文字に変わらないよう、記号の文字ではなく SVG で描く
+const paths = {
+  open: 'M8 16 16.5 7.5M9 7h8v8',
+  mail: 'M4 6.5h16v11H4zM4.5 7l7.5 6 7.5-6',
+  back: 'm14.5 6-6 6 6 6',
+};
+const { name } = Astro.props as { name: keyof typeof paths };
+---
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={paths[name]}></path></svg>

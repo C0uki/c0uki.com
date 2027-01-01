@@ -36,6 +36,7 @@ npm run check    # 型の検査
 | `src/components/` | `TrackList`（一覧）、`WorkPanel` / `ProfilePanel`（右の画面）、`PlayerBar`（再生バー）、`T`（日英の文） |
 | `src/scripts/player.ts` | 作品の切り替え、キー操作、絞り込み |
 | `public/esd/config.yml` | 管理画面の項目 |
+| `public/.well-known/discord` | Discord の「接続」に c0uki.com を載せるための確認用。消さない |
 
 `public/esd/cms/` は、ビルドや開発サーバーの起動時に npm パッケージから写されるファイルです。
 

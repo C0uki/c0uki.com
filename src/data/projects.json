@@ -352,7 +352,7 @@
       "label": "developing",
       "hold": false,
       "description": {
-        "ja": "azooKey のニューラルかな漢字変換（Zenzai）を使った、Windows 向けの日本語 IME。TSF の層と候補ウィンドウをゼロから作り直しています。いまは雛形の段階です。",
+        "ja": "azooKeyのニューラルかな漢字変換（Zenzai）を使った、Windows向けの日本語IME。TSF層・候補ウィンドウ・設定アプリ・インストーラまで自作し、完全オフラインで動きます。",
         "en": "A Japanese IME for Windows built on azooKey's neural kana-kanji conversion (Zenzai), with the TSF layer and candidate window rebuilt from scratch. Still at the scaffolding stage."
       },
       "tags": [
